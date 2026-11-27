@@ -1,3 +1,4 @@
+import { useHidePreloader } from './hooks/userHidePreloader';
 import Navbar from './components/Navbar/Navbar';
 import Hero from './components/Hero/Hero';
 import About from './components/About/About';
@@ -8,6 +9,7 @@ import Contact from './components/Contact/Contact';
 import moonImage from './moon.webp';
 
 function App() {
+    useHidePreloader();
   return (
     <div>
       <Navbar />
